@@ -1,0 +1,25 @@
+Problematica:
+El ususrio quiere saber cuantas letras tiene una palabra
+
+Algoritmo:
+1.Solicita al usuario que ingrese una palabra
+Contarimaos la cantidad de letras en le palabra ingresada
+3.Mostraemos al ususario la canidad de letras  que tiene  la palabra ingresada
+
+Pseudocodigo:
+
+
+    INICIO DEL PROGRAMA
+
+    // Paso 1: Solicitar entrada al usuario
+    Mostrar mensaje: "Por favor, ingrese una palabra:"
+    Leer palabra_ingresada
+
+    // Paso 2: Calcular la cantidad de letras
+    Definir cantidad_letras Como Entero
+    cantidad_letras ASIGNA Longitud(palabra_ingresada)
+
+    // Paso 3: Mostrar el resultado
+    Mostrar mensaje: "La palabra ingresada tiene ", cantidad_letras, " letras."
+
+FIN DEL PROGRAMA
